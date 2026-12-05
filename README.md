@@ -1,17 +1,17 @@
 # Patrik Korec
 
-I build software that connects real-world problems with practical technology.
+Product engineer and full-stack developer focused on building practical software for real-world workflows. Founder of Thrive Dev.
 
-My focus is full-stack development, product engineering, workflow automation and AI integrations.
+I work across product development, from user interfaces and backend systems to workflow automation and AI integrations.
 
-## What I work with
+## Technologies
 
 TypeScript · React · Next.js · Node.js · Python · PostgreSQL · Supabase · Docker · GitHub Actions
 
 ## Interests
 
-- Building useful digital products and internal systems
-- Turning complex processes into simple user experiences
-- Reliable integrations, automation and developer tooling
+- Digital products and internal tools
+- Clear, useful user experiences
+- Integrations, automation and developer tooling
 
-Open to collaborating on interesting products and engineering challenges.
+Open to collaboration on product and engineering challenges.
