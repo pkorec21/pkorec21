@@ -34,4 +34,4 @@ TypeScript · Python · Next.js · Node.js · PostgreSQL · Prisma · Docker · 
 
 ## About this profile
 
-Most of my code is private, so this page links to written case studies and results rather than screenshots of code. Failed and negative test runs are kept alongside the passing ones.
+Most of my code is private, so this page summarises results rather than showing code. Failed and negative test runs are kept alongside the passing ones.
